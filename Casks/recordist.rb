@@ -1,8 +1,8 @@
 cask "recordist" do
-  version "1.1.9"
-  sha256 "802d99fbf6fe941082fc668d4796391a39b4b8ad0641d5b49493839570d9b80d"
+  version "1.1.10"
+  sha256 "125374d4e9576ac5ab3b8350fbdeea378251896b01ce5e567bf43518171aab67"
 
-  url "https://recordist.app/get/mac/latest?from=brew"
+  url "https://recordist.app/get/mac/v/Recordist_#{version}_aarch64.dmg?from=brew"
   name "Recordist"
   desc "Memory of every conversation that matters, kept on your own devices"
   homepage "https://recordist.app/"
