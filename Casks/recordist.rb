@@ -1,6 +1,6 @@
 cask "recordist" do
-  version "1.2.0"
-  sha256 "6fe8de1d00b4bc89e070d18718e39c3c67c799f44ab3d4862e2bf6297161d981"
+  version "1.2.1"
+  sha256 "838d8676c9437e0a14e1a8a1a2752067bfbb1e908e05c239318a8abbf52a5211"
 
   url "https://recordist.app/get/mac/v/Recordist_#{version}_aarch64.dmg?from=brew"
   name "Recordist"
